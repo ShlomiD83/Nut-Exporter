@@ -343,7 +343,7 @@ dependencies = [
 
 [[package]]
 name = "prometheus-nut-exporter"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "env_logger",
  "form_urlencoded",

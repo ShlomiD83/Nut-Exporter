@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-30
+
+### Changed
+
+- Updated dependencies: `tokio` 1.54.1 -> 1.55.0 and `hyper-util` 0.1.21 -> 0.1.22. `tokio` no longer pulls in `parking_lot`, so 7 fewer crates. No changes to configuration, metrics or the dashboard.
+
 ## [2.0.0] - 2026-12-10
 
 ### Added
